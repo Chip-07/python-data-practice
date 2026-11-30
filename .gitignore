@@ -1,10 +1,8 @@
-# Môi trường ảo
 .venv/
 venv/
 env/
-
-# Cache Python & VS Code / macOS
 __pycache__/
 *.py[cod]
 .DS_Store
 .vscode/
+tempCodeRunnerFile.py
